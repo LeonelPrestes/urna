@@ -1,0 +1,150 @@
+/* Remove a margem padrão do navegador e define a fonte principal da página */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+
+  /* display flex ajuda a organizar os elementos na tela */
+  display: flex;
+
+  /* Centraliza a urna na horizontal */
+  justify-content: center;
+
+  /* Centraliza a urna na vertical */
+  align-items: center;
+
+  /* Faz o body ocupar a altura inteira da tela */
+  height: 100vh;
+}
+
+/* Caixa principal da urna eletrônica */
+.urna {
+  display: flex;
+  gap: 20px;
+
+  background-color: #333;
+  color: #fff;
+
+  padding: 20px;
+  border-radius: 8px;
+
+  /* Cria uma sombra ao redor da urna */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Área do visor da urna */
+.display {
+  width: 180px;
+  padding: 15px;
+
+  background-color: #222;
+  border-radius: 5px;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Imagem que aparece dentro do visor */
+.display img {
+  width: 100px;
+  height: 100px;
+
+  margin-bottom: 10px;
+  border-radius: 5px;
+
+  /* Faz a imagem preencher o espaço sem ficar distorcida */
+  object-fit: cover;
+}
+
+/* Campo onde aparece o número digitado */
+.num-input {
+  width: 80px;
+  margin-bottom: 10px;
+
+  font-size: 1.5em;
+  text-align: center;
+
+  color: #fff;
+  background-color: #333;
+
+  border: none;
+
+  /* Remove a borda azul que aparece ao clicar no input */
+  outline: none;
+}
+
+/* Área dos botões numéricos */
+.buttons {
+  display: grid;
+
+  /* Cria 3 colunas com o mesmo tamanho */
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 10px;
+}
+
+/* Estilo geral dos botões numéricos e dos botões de ação */
+.btn,
+.btn-action {
+  padding: 10px;
+
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+
+  /* Mostra a mãozinha ao passar o mouse */
+  cursor: pointer;
+}
+
+/* Botões numéricos */
+.btn {
+  font-size: 1em;
+  background-color: #555;
+}
+
+/* hover aplica estilo quando o mouse passa por cima */
+.btn:hover {
+  background-color: #777;
+}
+
+/* Grupo dos botões BR, Corrige e Confirma */
+.btn-action-group {
+  display: flex;
+  gap: 5px;
+
+  margin-top: 10px;
+
+  justify-content: space-between;
+}
+
+/* Botões de ação */
+.btn-action {
+  flex: 1;
+
+  font-size: 0.9em;
+  background-color: #444;
+}
+
+/* Efeito ao passar o mouse nos botões de ação */
+.btn-action:hover {
+  background-color: #666;
+}
+
+/* Botão de voto em branco */
+.branco {
+  background-color: #ddd;
+  color: #000;
+}
+
+/* Botão corrigir */
+.corrige {
+  background-color: #f39c12;
+  color: #000;
+}
+
+/* Botão confirmar */
+.confirma {
+  background-color: #27ae60;
+}

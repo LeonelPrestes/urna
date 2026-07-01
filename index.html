@@ -1,0 +1,93 @@
+<!-- Informa ao navegador que estamos usando HTML5 -->
+<!DOCTYPE html>
+
+<!-- Tag principal da página. O atributo lang define o idioma do site -->
+<html lang="pt-BR">
+
+<head>
+  <!-- Define o padrão de caracteres, permitindo acentos e ç -->
+  <meta charset="UTF-8">
+
+  <!-- Faz o site se adaptar melhor em celulares e telas menores -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Título que aparece na aba do navegador -->
+  <title>Urna Eletrônica</title>
+
+  <!-- Importa o arquivo CSS, responsável pelo visual da página -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Container principal da urna eletrônica -->
+  <div class="urna">
+
+    <!-- Área do visor da urna -->
+    <div class="display">
+
+      <!-- 
+        input cria um campo na tela.
+        type="text" define que ele mostra texto.
+        id será usado no JavaScript para acessar esse campo.
+        class será usada no CSS para estilizar.
+        placeholder mostra um texto inicial.
+        maxlength limita a quantidade de caracteres.
+        readonly impede que o usuário digite pelo teclado.
+      -->
+      <input 
+        type="text" 
+        id="numInput" 
+        class="num-input" 
+        placeholder="--" 
+        maxlength="2" 
+        readonly
+      >
+
+      <!-- Área onde aparecerá a imagem e o nome do candidato -->
+      <div id="candidateInfo">
+        <img 
+          src="https://th.bing.com/th/id/R.96941818d0bd498576e27fdb31591687?rik=3n91ySejztBBiQ&pid=ImgRaw&r=0" 
+          alt="Imagem inicial da urna"
+        >
+        <p>Digite o número</p>
+      </div>
+    </div>
+
+    <!-- Área dos botões da urna -->
+    <div class="painel-botoes">
+
+      <!-- Grupo dos botões numéricos -->
+      <div class="buttons">
+        <!-- button cria um botão. onclick chama uma função JavaScript ao clicar -->
+        <button class="btn" onclick="addNumber(1)">1</button>
+        <button class="btn" onclick="addNumber(2)">2</button>
+        <button class="btn" onclick="addNumber(3)">3</button>
+
+        <button class="btn" onclick="addNumber(4)">4</button>
+        <button class="btn" onclick="addNumber(5)">5</button>
+        <button class="btn" onclick="addNumber(6)">6</button>
+
+        <button class="btn" onclick="addNumber(7)">7</button>
+        <button class="btn" onclick="addNumber(8)">8</button>
+        <button class="btn" onclick="addNumber(9)">9</button>
+
+        <!-- Div vazia usada para ajudar a centralizar o botão 0 -->
+        <div></div>
+        <button class="btn" onclick="addNumber(0)">0</button>
+        <div></div>
+      </div>
+
+      <!-- Grupo dos botões de ação -->
+      <div class="btn-action-group">
+        <button class="btn-action branco" onclick="voteBlank()">BR</button>
+        <button class="btn-action corrige" onclick="correct()">Corrige</button>
+        <button class="btn-action confirma" onclick="confirmVote()">Confirma</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Importa o arquivo JavaScript, responsável pela lógica da urna -->
+  <script src="script.js"></script>
+</body>
+
+</html>
